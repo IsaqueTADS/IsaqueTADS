@@ -11,7 +11,7 @@
 
 <p align="center">
   Construo APIs e aplicações web com TypeScript, Node.js, React e PostgreSQL,<br>
-  com foco em código organizado, arquitetura clara e software pronto para produção.
+  com foco em código organizado, testes e arquitetura clara.
 </p>
 
 <p align="center">
@@ -36,7 +36,20 @@ Atuo principalmente no ecossistema **TypeScript e Node.js**, desenvolvendo APIs,
 
 No front-end, trabalho com **React e Next.js**, buscando interfaces organizadas, tipadas e fáceis de manter.
 
+Também tenho interesse em **suporte de TI e suporte a sistemas**: uso Windows e Linux no dia a dia e tenho base acadêmica em redes e banco de dados com SQL.
+
 Tenho interesse constante em **arquitetura de software, qualidade de código, bancos de dados e infraestrutura**, sempre pensando na evolução das aplicações em produção.
+
+**Busco uma oportunidade remota** em desenvolvimento back-end ou full stack, suporte de TI ou suporte a sistemas.
+
+<br>
+
+## Projetos em destaque
+
+- **[GymPass API](https://github.com/IsaqueTADS/gympass-api)**: check-ins em academias com geolocalização. Fastify, Prisma, PostgreSQL, JWT, testes unitários e E2E com GitHub Actions.
+- **Fit.AI** ([API](https://github.com/IsaqueTADS/treinos-api) · [front-end](https://github.com/IsaqueTADS/treinos-frontend) · [aplicação](https://apptreinos.isaque.dev.br)): planos de treino com assistente de IA. Baseado no bootcamp do Full Stack Club, com modificações minhas. A primeira abertura pode levar cerca de um minuto.
+- **Focuz** ([API](https://github.com/IsaqueTADS/focuz-api) · [front-end](https://github.com/IsaqueTADS/focuz-frontend)): plataforma de eventos com mapas, painel e pagamento de destaque via Stripe.
+- **[CashyBank API](https://github.com/IsaqueTADS/cashybank-api)**: controle financeiro pessoal com autenticação, filtros, paginação e documentação interativa.
 
 <br>
 
